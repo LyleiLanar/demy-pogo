@@ -19,7 +19,7 @@
 // beats / losesTo: a legfontosabb nyert és vesztett párharcok ({ id, name, rank, legendary }, mint az ágban)
 // PVPOKE_MOVE_TYPES: az ajánlott mozdulatok típusa (a PvPoke-szettekből és a pokemon.js-ből)
 
-const PVPOKE_DATE = '2026. 12. 07.';
+const PVPOKE_DATE = '2026. 12. 14.';
 
 const PVPOKE = {
   aegislash_shield: {
@@ -28,28 +28,28 @@ const PVPOKE = {
     types: ['steel', 'ghost'],
     evolution: [
       [
-        { id: 'honedge', name: 'Honedge', rank: 913 },
+        { id: 'honedge', name: 'Honedge', rank: 900 },
       ],
       [
-        { id: 'doublade', name: 'Doublade', rank: 87, candy: 25 },
+        { id: 'doublade', name: 'Doublade', rank: 83, candy: 25 },
       ],
       [
-        { id: 'aegislash_shield', name: 'Aegislash (Shield)', rank: 89, current: true, candy: 100 },
+        { id: 'aegislash_shield', name: 'Aegislash (Shield)', rank: 88, current: true, candy: 100 },
       ],
     ],
     buddyKm: 5,
     greatLeague: {
-      rank: 89,
+      rank: 88,
       moveset: { fast: ['Psycho Cut'], charged: ['Shadow Ball', 'Gyro Ball'] },
       beats: [
         { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
-        { id: 'clodsire', name: 'Clodsire', rank: 19, raidRank: 54 },
-        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/12/14', cp: 1500 },
     },
@@ -80,7 +80,7 @@ const PVPOKE = {
         { id: 'abra', name: 'Abra', raidRank: 111 },
       ],
       [
-        { id: 'kadabra', name: 'Kadabra', rank: 1090, raidRank: 78, candy: 25 },
+        { id: 'kadabra', name: 'Kadabra', rank: 1083, raidRank: 78, candy: 25 },
       ],
       [
         {
@@ -107,7 +107,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Counter', 'Dazzling Gleam', 'Psychic'],
     greatLeague: {
-      rank: 941,
+      rank: 936,
       moveset: { fast: ['Psycho Cut'], charged: ['Fire Punch', 'Shadow Ball'] },
       bestIv: { iv: '1/15/15', cp: 1495 },
     },
@@ -154,7 +154,7 @@ const PVPOKE = {
         { id: 'swablu', name: 'Swablu', raidRank: 127 },
       ],
       [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64, current: true, candy: 400 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64, current: true, candy: 400 },
       ],
     ],
     raid: {
@@ -165,17 +165,17 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Moonblast'],
     greatLeague: {
-      rank: 6,
+      rank: 8,
       moveset: { fast: ['Dragon Breath'], charged: ['Moonblast', 'Flamethrower'] },
       beats: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       bestIv: { iv: '0/14/15', cp: 1497 },
     },
@@ -186,12 +186,12 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 23,
+        rank: 24,
         moveset: { fast: ['Dragon Breath'], charged: ['Moonblast', 'Flamethrower'] },
         beats: [
-          { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
           { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
-          { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
+          { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
         ],
         losesTo: [
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
@@ -232,7 +232,7 @@ const PVPOKE = {
         { id: 'mareep', name: 'Mareep', raidRank: 98 },
       ],
       [
-        { id: 'flaaffy', name: 'Flaaffy', rank: 244, raidRank: 73, candy: 25 },
+        { id: 'flaaffy', name: 'Flaaffy', rank: 240, raidRank: 73, candy: 25 },
       ],
       [
         { id: 'ampharos', name: 'Ampharos', rank: 22, raidRank: 24, current: true, candy: 100 },
@@ -246,7 +246,7 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Dragon Pulse'],
     greatLeague: {
-      rank: 234,
+      rank: 242,
       moveset: { fast: ['Volt Switch'], charged: ['Brutal Swing', 'Trailblaze'] },
       bestIv: { iv: '0/13/11', cp: 1499 },
     },
@@ -299,7 +299,7 @@ const PVPOKE = {
     types: ['fighting', 'ghost'],
     evolution: [
       [
-        { id: 'mankey', name: 'Mankey', rank: 785, raidRank: 118 },
+        { id: 'mankey', name: 'Mankey', rank: 786, raidRank: 118 },
       ],
       [
         { id: 'primeape', name: 'Primeape', rank: 160, raidRank: 57, candy: 50 },
@@ -308,7 +308,7 @@ const PVPOKE = {
         {
           id: 'annihilape',
           name: 'Annihilape',
-          rank: 34,
+          rank: 31,
           raidRank: 24,
           current: true,
           candy: 100,
@@ -327,14 +327,14 @@ const PVPOKE = {
       rank: 50,
       moveset: { fast: ['Low Kick'], charged: ['Rage Fist', 'Ice Punch'] },
       beats: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '2/15/15', cp: 1499 },
     },
@@ -355,17 +355,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 34,
+        rank: 31,
         moveset: { fast: ['Low Kick'], charged: ['Rage Fist', 'Ice Punch'] },
         beats: [
           { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+          { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
         ],
         bestIv: { iv: '2/15/15', cp: 1499 },
       },
@@ -400,7 +400,7 @@ const PVPOKE = {
         { id: 'dewpider', name: 'Dewpider' },
       ],
       [
-        { id: 'araquanid', name: 'Araquanid', rank: 35, raidRank: 54, current: true, candy: 50 },
+        { id: 'araquanid', name: 'Araquanid', rank: 32, raidRank: 54, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -410,17 +410,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 35,
+      rank: 32,
       moveset: { fast: ['Infestation'], charged: ['Water Pulse', 'Mirror Coat'] },
       beats: [
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       losesTo: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/10/15', cp: 1500 },
     },
@@ -431,17 +431,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 51,
+        rank: 44,
         moveset: { fast: ['Infestation'], charged: ['Water Pulse', 'Mirror Coat'] },
         beats: [
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+          { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         ],
         losesTo: [
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
         ],
         bestIv: { iv: '0/10/15', cp: 1500 },
       },
@@ -469,7 +469,7 @@ const PVPOKE = {
         { id: 'marill', name: 'Marill', raidRank: 203, candy: 25 },
       ],
       [
-        { id: 'azumarill', name: 'Azumarill', rank: 31, raidRank: 139, current: true, candy: 25 },
+        { id: 'azumarill', name: 'Azumarill', rank: 39, raidRank: 139, current: true, candy: 25 },
       ],
     ],
     raid: {
@@ -479,17 +479,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 31,
+      rank: 39,
       moveset: { fast: ['Bubble'], charged: ['Ice Beam', 'Play Rough'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '0/15/15', cp: 1499 },
     },
@@ -508,7 +508,7 @@ const PVPOKE = {
         { id: 'shieldon', name: 'Shieldon', raidRank: 88 },
       ],
       [
-        { id: 'bastiodon', name: 'Bastiodon', rank: 200, raidRank: 65, current: true, candy: 50 },
+        { id: 'bastiodon', name: 'Bastiodon', rank: 209, raidRank: 65, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -518,7 +518,7 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 200,
+      rank: 209,
       moveset: { fast: ['Smack Down'], charged: ['Stone Edge', 'Flamethrower'] },
       bestIv: { iv: '0/15/14', cp: 1497 },
     },
@@ -529,7 +529,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 456,
+        rank: 476,
         moveset: { fast: ['Smack Down'], charged: ['Stone Edge', 'Flamethrower'] },
         bestIv: { iv: '0/15/14', cp: 1497 },
       },
@@ -551,10 +551,10 @@ const PVPOKE = {
     types: ['dragon', 'ice'],
     evolution: [
       [
-        { id: 'frigibax', name: 'Frigibax', rank: 700, raidRank: 64 },
+        { id: 'frigibax', name: 'Frigibax', rank: 719, raidRank: 64 },
       ],
       [
-        { id: 'arctibax', name: 'Arctibax', rank: 330, raidRank: 49, candy: 25 },
+        { id: 'arctibax', name: 'Arctibax', rank: 329, raidRank: 49, candy: 25 },
       ],
       [
         { id: 'baxcalibur', name: 'Baxcalibur', rank: 367, raidRank: 4, current: true, candy: 100 },
@@ -568,7 +568,7 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Glaive Rush'],
     greatLeague: {
-      rank: 563,
+      rank: 569,
       moveset: { fast: ['Dragon Breath'], charged: ['Glaive Rush', 'Avalanche'] },
       bestIv: { iv: '0/15/5', cp: 1500 },
     },
@@ -598,7 +598,7 @@ const PVPOKE = {
         { id: 'torchic', name: 'Torchic', raidRank: 113 },
       ],
       [
-        { id: 'combusken', name: 'Combusken', rank: 464, raidRank: 83, candy: 25 },
+        { id: 'combusken', name: 'Combusken', rank: 442, raidRank: 83, candy: 25 },
       ],
       [
         { id: 'blaziken', name: 'Blaziken', rank: 191, raidRank: 9, current: true, candy: 100 },
@@ -612,7 +612,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Blast Burn', 'Stone Edge'],
     greatLeague: {
-      rank: 287,
+      rank: 265,
       moveset: { fast: ['Ember'], charged: ['Aura Sphere', 'Blast Burn'] },
       bestIv: { iv: '1/15/15', cp: 1499 },
     },
@@ -623,7 +623,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 254,
+        rank: 232,
         moveset: { fast: ['Ember'], charged: ['Aura Sphere', 'Blaze Kick'] },
         bestIv: { iv: '1/15/15', cp: 1499 },
       },
@@ -649,7 +649,7 @@ const PVPOKE = {
         { id: 'happiny', name: 'Happiny', raidRank: 166 },
       ],
       [
-        { id: 'chansey', name: 'Chansey', rank: 704, raidRank: 156, candy: 25, buddyKm: 15, quest: true },
+        { id: 'chansey', name: 'Chansey', rank: 706, raidRank: 156, candy: 25, buddyKm: 15, quest: true },
       ],
       [
         { id: 'blissey', name: 'Blissey', rank: 691, raidRank: 110, current: true, candy: 50 },
@@ -668,7 +668,7 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Wild Charge'],
     greatLeague: {
-      rank: 968,
+      rank: 973,
       moveset: { fast: ['Zen Headbutt'], charged: ['Wild Charge', 'Dazzling Gleam'] },
       bestIv: { iv: '0/15/3', cp: 1499 },
     },
@@ -685,10 +685,10 @@ const PVPOKE = {
     maxForms: ['Dynamax'],
     evolution: [
       [
-        { id: 'bulbasaur', name: 'Bulbasaur', rank: 1056, raidRank: 104, current: true },
+        { id: 'bulbasaur', name: 'Bulbasaur', rank: 1051, raidRank: 104, current: true },
       ],
       [
-        { id: 'ivysaur', name: 'Ivysaur', rank: 807, raidRank: 59, candy: 25 },
+        { id: 'ivysaur', name: 'Ivysaur', rank: 803, raidRank: 59, candy: 25 },
       ],
       [
         { id: 'venusaur', name: 'Venusaur', rank: 203, raidRank: 8, candy: 100 },
@@ -706,13 +706,13 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 1056,
+      rank: 1051,
       moveset: { fast: ['Vine Whip'], charged: ['Power Whip', 'Seed Bomb'] },
       bestIv: { iv: '15/15/15', cp: 1260 },
     },
     shadow: {
       greatLeague: {
-        rank: 1063,
+        rank: 1056,
         moveset: { fast: ['Vine Whip'], charged: ['Power Whip', 'Seed Bomb'] },
         bestIv: { iv: '15/15/15', cp: 1260 },
       },
@@ -734,7 +734,7 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 134,
+      rank: 147,
       moveset: { fast: ['Rock Throw'], charged: ['Rock Slide', 'Moonblast'] },
       bestIv: { iv: '5/15/15', cp: 1498 },
     },
@@ -774,7 +774,7 @@ const PVPOKE = {
         { id: 'charmander', name: 'Charmander', raidRank: 117 },
       ],
       [
-        { id: 'charmeleon', name: 'Charmeleon', rank: 641, raidRank: 73, candy: 25 },
+        { id: 'charmeleon', name: 'Charmeleon', rank: 615, raidRank: 73, candy: 25 },
       ],
       [
         { id: 'charizard', name: 'Charizard', rank: 123, raidRank: 21, current: true, candy: 100 },
@@ -794,7 +794,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Ember', 'Wing Attack', 'Blast Burn', 'Flamethrower', 'Dragon Breath'],
     greatLeague: {
-      rank: 305,
+      rank: 293,
       moveset: { fast: ['Ember'], charged: ['Blast Burn', 'Air Cutter'] },
       bestIv: { iv: '0/15/13', cp: 1500 },
     },
@@ -805,7 +805,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 218,
+        rank: 201,
         moveset: { fast: ['Ember'], charged: ['Blast Burn', 'Air Cutter'] },
         bestIv: { iv: '0/15/13', cp: 1500 },
       },
@@ -830,7 +830,7 @@ const PVPOKE = {
         { id: 'grubbin', name: 'Grubbin', raidRank: 82 },
       ],
       [
-        { id: 'charjabug', name: 'Charjabug', rank: 36, raidRank: 58, current: true, candy: 25 },
+        { id: 'charjabug', name: 'Charjabug', rank: 40, raidRank: 58, current: true, candy: 25 },
       ],
       [
         { id: 'vikavolt', name: 'Vikavolt', rank: 351, raidRank: 4, candy: 100, item: 'Magnetic Lure' },
@@ -844,33 +844,33 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Volt Switch'],
     greatLeague: {
-      rank: 36,
+      rank: 40,
       moveset: { fast: ['Volt Switch'], charged: ['Discharge', 'X-Scissor'] },
       beats: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/13/15', cp: 1497 },
     },
     shadow: {
       greatLeague: {
-        rank: 43,
+        rank: 47,
         moveset: { fast: ['Volt Switch'], charged: ['Discharge', 'X-Scissor'] },
         beats: [
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
           { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
-          { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'rillaboom', name: 'Rillaboom', rank: 25, raidRank: 13 },
         ],
         losesTo: [
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         ],
         bestIv: { iv: '0/13/15', cp: 1497 },
       },
@@ -907,7 +907,7 @@ const PVPOKE = {
     },
     buddyKm: 1,
     greatLeague: {
-      rank: 1102,
+      rank: 1110,
       moveset: { fast: ['Bullet Seed'], charged: ['Dazzling Gleam', 'Solar Beam'] },
       bestIv: { iv: '0/13/15', cp: 1496 },
     },
@@ -927,7 +927,7 @@ const PVPOKE = {
         { id: 'scorbunny', name: 'Scorbunny', raidRank: 110 },
       ],
       [
-        { id: 'raboot', name: 'Raboot', rank: 929, raidRank: 76, candy: 25 },
+        { id: 'raboot', name: 'Raboot', rank: 922, raidRank: 76, candy: 25 },
       ],
       [
         { id: 'cinderace', name: 'Cinderace', rank: 439, raidRank: 34, current: true, candy: 100 },
@@ -947,7 +947,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Blast Burn'],
     greatLeague: {
-      rank: 654,
+      rank: 635,
       moveset: { fast: ['Fire Spin'], charged: ['Pyro Ball', 'Blast Burn'] },
       bestIv: { iv: '0/15/15', cp: 1500 },
     },
@@ -966,7 +966,7 @@ const PVPOKE = {
         { id: 'wooper_paldean', name: 'Paldean Wooper', raidRank: 91 },
       ],
       [
-        { id: 'clodsire', name: 'Clodsire', rank: 19, raidRank: 54, current: true, candy: 50 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -977,17 +977,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Megahorn'],
     greatLeague: {
-      rank: 19,
+      rank: 12,
       moveset: { fast: ['Poison Sting'], charged: ['Earthquake', 'Stone Edge'] },
       beats: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       losesTo: [
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
       ],
       bestIv: { iv: '0/14/13', cp: 1499 },
     },
@@ -1003,7 +1003,7 @@ const PVPOKE = {
     types: ['ghost'],
     evolution: [
       [
-        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 8, raidRank: 89, current: true },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89, current: true },
       ],
       [
         { id: 'cursola', name: 'Cursola', rank: 682, raidRank: 48, candy: 50 },
@@ -1016,17 +1016,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 8,
+      rank: 11,
       moveset: { fast: ['Astonish'], charged: ['Night Shade', 'Power Gem'] },
       beats: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
         { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
       ],
       losesTo: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       bestIv: { iv: '0/15/15', cp: 1498 },
     },
@@ -1041,7 +1041,7 @@ const PVPOKE = {
         { id: 'rookidee', name: 'Rookidee', raidRank: 113 },
       ],
       [
-        { id: 'corvisquire', name: 'Corvisquire', rank: 679, raidRank: 86, candy: 25 },
+        { id: 'corvisquire', name: 'Corvisquire', rank: 681, raidRank: 86, candy: 25 },
       ],
       [
         { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35, current: true, candy: 100 },
@@ -1060,17 +1060,17 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Iron Head', 'Air Cutter'],
     greatLeague: {
-      rank: 11,
+      rank: 13,
       moveset: { fast: ['Sand Attack'], charged: ['Air Cutter', 'Iron Head'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       losesTo: [
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/13/14', cp: 1500 },
     },
@@ -1091,17 +1091,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 17,
+        rank: 16,
         moveset: { fast: ['Sand Attack'], charged: ['Air Cutter', 'Iron Head'] },
         beats: [
-          { id: 'clodsire', name: 'Clodsire', rank: 19, raidRank: 54 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
           { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         ],
         bestIv: { iv: '0/13/14', cp: 1500 },
       },
@@ -1138,17 +1138,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 4,
+      rank: 3,
       moveset: { fast: ['Peck'], charged: ['Surf', 'Fly'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
       ],
       losesTo: [
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       bestIv: { iv: '0/14/11', cp: 1500 },
     },
@@ -1175,7 +1175,7 @@ const PVPOKE = {
     maxForms: ['Dynamax'],
     evolution: [
       [
-        { id: 'darumaka', name: 'Darumaka', rank: 788, raidRank: 92 },
+        { id: 'darumaka', name: 'Darumaka', rank: 780, raidRank: 92 },
       ],
       [
         {
@@ -1200,7 +1200,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 469,
+      rank: 482,
       moveset: { fast: ['Incinerate'], charged: ['Rock Slide', 'Overheat'] },
       bestIv: { iv: '0/15/11', cp: 1498 },
     },
@@ -1211,7 +1211,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 311,
+        rank: 328,
         moveset: { fast: ['Incinerate'], charged: ['Rock Slide', 'Overheat'] },
         bestIv: { iv: '0/15/11', cp: 1498 },
       },
@@ -1233,10 +1233,10 @@ const PVPOKE = {
     types: ['grass', 'ghost'],
     evolution: [
       [
-        { id: 'rowlet', name: 'Rowlet', rank: 1052, raidRank: 138 },
+        { id: 'rowlet', name: 'Rowlet', rank: 1054, raidRank: 138 },
       ],
       [
-        { id: 'dartrix', name: 'Dartrix', rank: 227, raidRank: 80, candy: 25 },
+        { id: 'dartrix', name: 'Dartrix', rank: 239, raidRank: 80, candy: 25 },
       ],
       [
         { id: 'decidueye', name: 'Decidueye', rank: 236, raidRank: 20, current: true, candy: 100 },
@@ -1250,7 +1250,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Frenzy Plant'],
     greatLeague: {
-      rank: 534,
+      rank: 542,
       moveset: { fast: ['Leafage'], charged: ['Frenzy Plant', 'Spirit Shackle'] },
       bestIv: { iv: '0/14/11', cp: 1497 },
     },
@@ -1271,7 +1271,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 315,
+      rank: 351,
       moveset: { fast: ['Thunder Shock'], charged: ['Discharge', 'Play Rough'] },
       bestIv: { iv: '0/14/12', cp: 1500 },
     },
@@ -1301,7 +1301,7 @@ const PVPOKE = {
         { id: 'fennekin', name: 'Fennekin', raidRank: 115 },
       ],
       [
-        { id: 'braixen', name: 'Braixen', rank: 527, raidRank: 77, candy: 25 },
+        { id: 'braixen', name: 'Braixen', rank: 496, raidRank: 77, candy: 25 },
       ],
       [
         { id: 'delphox', name: 'Delphox', rank: 281, raidRank: 15, current: true, candy: 100 },
@@ -1315,7 +1315,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Blast Burn'],
     greatLeague: {
-      rank: 445,
+      rank: 432,
       moveset: { fast: ['Scratch'], charged: ['Psyshock', 'Blast Burn'] },
       bestIv: { iv: '0/11/14', cp: 1499 },
     },
@@ -1326,7 +1326,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 528,
+        rank: 527,
         moveset: { fast: ['Scratch'], charged: ['Psyshock', 'Blast Burn'] },
         bestIv: { iv: '0/11/14', cp: 1499 },
       },
@@ -1354,17 +1354,17 @@ const PVPOKE = {
     },
     buddyKm: 20,
     greatLeague: {
-      rank: 37,
-      moveset: { fast: ['Low Kick'], charged: ['Psycho Boost', 'Thunderbolt'] },
+      rank: 45,
+      moveset: { fast: ['Low Kick'], charged: ['Psycho Boost', 'Rock Slide'] },
       beats: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
         { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
-        { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       bestIv: { iv: '0/15/15', cp: 1500 },
     },
@@ -1395,17 +1395,17 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 52,
+      rank: 48,
       moveset: { fast: ['Waterfall'], charged: ['Surf', 'Outrage'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/15/15', cp: 1499 },
     },
@@ -1431,18 +1431,18 @@ const PVPOKE = {
     types: ['steel', 'ghost'],
     evolution: [
       [
-        { id: 'honedge', name: 'Honedge', rank: 913 },
+        { id: 'honedge', name: 'Honedge', rank: 900 },
       ],
       [
-        { id: 'doublade', name: 'Doublade', rank: 87, current: true, candy: 25 },
+        { id: 'doublade', name: 'Doublade', rank: 83, current: true, candy: 25 },
       ],
       [
-        { id: 'aegislash_shield', name: 'Aegislash (Shield)', rank: 89, candy: 100 },
+        { id: 'aegislash_shield', name: 'Aegislash (Shield)', rank: 88, candy: 100 },
       ],
     ],
     buddyKm: 5,
     greatLeague: {
-      rank: 87,
+      rank: 83,
       moveset: { fast: ['Shadow Claw'], charged: ['Sacred Sword', 'Iron Head'] },
       beats: [
         { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
@@ -1450,9 +1450,9 @@ const PVPOKE = {
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
       ],
       losesTo: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/11/14', cp: 1500 },
     },
@@ -1468,7 +1468,7 @@ const PVPOKE = {
     types: ['ghost', 'flying'],
     evolution: [
       [
-        { id: 'drifloon', name: 'Drifloon', rank: 725, raidRank: 68 },
+        { id: 'drifloon', name: 'Drifloon', rank: 726, raidRank: 68 },
       ],
       [
         { id: 'drifblim', name: 'Drifblim', rank: 121, raidRank: 32, current: true, candy: 50 },
@@ -1481,7 +1481,7 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 418,
+      rank: 398,
       moveset: { fast: ['Hex'], charged: ['Shadow Ball', 'Icy Wind'] },
       bestIv: { iv: '0/15/12', cp: 1500 },
     },
@@ -1492,7 +1492,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 374,
+        rank: 367,
         moveset: { fast: ['Astonish'], charged: ['Shadow Ball', 'Icy Wind'] },
         bestIv: { iv: '0/15/12', cp: 1500 },
       },
@@ -1518,7 +1518,7 @@ const PVPOKE = {
         { id: 'wooloo', name: 'Wooloo' },
       ],
       [
-        { id: 'dubwool', name: 'Dubwool', rank: 186, current: true, candy: 50 },
+        { id: 'dubwool', name: 'Dubwool', rank: 179, current: true, candy: 50 },
       ],
     ],
     maxBattle: {
@@ -1528,7 +1528,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 186,
+      rank: 179,
       moveset: { fast: ['Take Down'], charged: ['Wild Charge', 'Body Slam'] },
       bestIv: { iv: '1/15/15', cp: 1497 },
     },
@@ -1547,7 +1547,7 @@ const PVPOKE = {
         { id: 'duskull', name: 'Duskull', raidRank: 102 },
       ],
       [
-        { id: 'dusclops', name: 'Dusclops', rank: 72, raidRank: 63, current: true, candy: 25 },
+        { id: 'dusclops', name: 'Dusclops', rank: 69, raidRank: 63, current: true, candy: 25 },
       ],
       [
         { id: 'dusknoir', name: 'Dusknoir', rank: 29, raidRank: 31, candy: 100, item: 'Sinnoh Stone' },
@@ -1563,25 +1563,25 @@ const PVPOKE = {
       rank: 84,
       moveset: { fast: ['Hex'], charged: ['Shadow Punch', 'Ice Punch'] },
       beats: [
-        { id: 'clodsire', name: 'Clodsire', rank: 19, raidRank: 54 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
         { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/11/15', cp: 1499 },
     },
     shadow: {
       greatLeague: {
-        rank: 72,
+        rank: 69,
         moveset: { fast: ['Hex'], charged: ['Shadow Punch', 'Ice Punch'] },
         beats: [
-          { id: 'stunfisk', name: 'Stunfisk', rank: 25, raidRank: 77 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
@@ -1623,7 +1623,7 @@ const PVPOKE = {
         {
           id: 'umbreon',
           name: 'Umbreon',
-          rank: 30,
+          rank: 38,
           raidRank: 94,
           candy: 25,
           buddyKm: 10,
@@ -1663,7 +1663,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 820,
+      rank: 816,
       moveset: { fast: ['Bullet Seed'], charged: ['Energy Ball', 'Grass Knot'] },
       bestIv: { iv: '0/14/15', cp: 1498 },
     },
@@ -1685,7 +1685,7 @@ const PVPOKE = {
         {
           id: 'electrode_hisuian',
           name: 'Hisuian Electrode',
-          rank: 38,
+          rank: 41,
           raidRank: 60,
           current: true,
           candy: 50,
@@ -1699,17 +1699,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 38,
+      rank: 41,
       moveset: { fast: ['Thunder Shock'], charged: ['Wild Charge', 'Energy Ball'] },
       beats: [
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       losesTo: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       bestIv: { iv: '1/14/14', cp: 1499 },
     },
@@ -1725,10 +1725,10 @@ const PVPOKE = {
     types: ['water', 'steel'],
     evolution: [
       [
-        { id: 'piplup', name: 'Piplup', rank: 1083, raidRank: 154 },
+        { id: 'piplup', name: 'Piplup', rank: 1081, raidRank: 154 },
       ],
       [
-        { id: 'prinplup', name: 'Prinplup', rank: 863, raidRank: 95, candy: 25 },
+        { id: 'prinplup', name: 'Prinplup', rank: 857, raidRank: 95, candy: 25 },
       ],
       [
         { id: 'empoleon', name: 'Empoleon', rank: 13, raidRank: 12, current: true, candy: 100 },
@@ -1742,17 +1742,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Hydro Cannon'],
     greatLeague: {
-      rank: 42,
+      rank: 33,
       moveset: { fast: ['Metal Sound'], charged: ['Hydro Cannon', 'Drill Peck'] },
       beats: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       losesTo: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'fearow', name: 'Fearow', rank: 32, raidRank: 51 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       bestIv: { iv: '0/13/15', cp: 1500 },
     },
@@ -1773,16 +1773,16 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 44,
+        rank: 35,
         moveset: { fast: ['Metal Sound'], charged: ['Hydro Cannon', 'Drill Peck'] },
         beats: [
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+          { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
         ],
         losesTo: [
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         ],
         bestIv: { iv: '0/13/15', cp: 1500 },
@@ -1816,7 +1816,7 @@ const PVPOKE = {
     maxForms: ['Dynamax'],
     evolution: [
       [
-        { id: 'drilbur', name: 'Drilbur', rank: 394, raidRank: 73 },
+        { id: 'drilbur', name: 'Drilbur', rank: 439, raidRank: 73 },
       ],
       [
         { id: 'excadrill', name: 'Excadrill', rank: 392, raidRank: 9, current: true, candy: 50 },
@@ -1834,7 +1834,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 542,
+      rank: 543,
       moveset: { fast: ['Mud Shot'], charged: ['Drill Run', 'Rock Slide'] },
       bestIv: { iv: '2/15/15', cp: 1499 },
     },
@@ -1845,7 +1845,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 483,
+        rank: 489,
         moveset: { fast: ['Mud Shot'], charged: ['Drill Run', 'Rock Slide'] },
         bestIv: { iv: '2/15/15', cp: 1499 },
       },
@@ -1870,7 +1870,7 @@ const PVPOKE = {
         { id: 'spearow', name: 'Spearow', raidRank: 112 },
       ],
       [
-        { id: 'fearow', name: 'Fearow', rank: 32, raidRank: 51, current: true, candy: 50 },
+        { id: 'fearow', name: 'Fearow', rank: 28, raidRank: 51, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -1881,17 +1881,17 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Twister'],
     greatLeague: {
-      rank: 32,
+      rank: 28,
       moveset: { fast: ['Peck'], charged: ['Drill Peck', 'Drill Run'] },
       beats: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'rillaboom', name: 'Rillaboom', rank: 25, raidRank: 13 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/15/14', cp: 1498 },
     },
@@ -1907,10 +1907,10 @@ const PVPOKE = {
     types: ['water'],
     evolution: [
       [
-        { id: 'totodile', name: 'Totodile', rank: 896, raidRank: 150 },
+        { id: 'totodile', name: 'Totodile', rank: 893, raidRank: 150 },
       ],
       [
-        { id: 'croconaw', name: 'Croconaw', rank: 255, raidRank: 135, candy: 25 },
+        { id: 'croconaw', name: 'Croconaw', rank: 246, raidRank: 135, candy: 25 },
       ],
       [
         { id: 'feraligatr', name: 'Feraligatr', rank: 8, raidRank: 13, current: true, candy: 100 },
@@ -1924,17 +1924,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Water Gun', 'Hydro Cannon'],
     greatLeague: {
-      rank: 46,
+      rank: 42,
       moveset: { fast: ['Shadow Claw'], charged: ['Hydro Cannon', 'Ice Beam'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
       ],
       losesTo: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       bestIv: { iv: '0/11/13', cp: 1499 },
     },
@@ -1955,17 +1955,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 62,
+        rank: 65,
         moveset: { fast: ['Shadow Claw'], charged: ['Hydro Cannon', 'Ice Beam'] },
         beats: [
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         ],
         losesTo: [
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-          { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+          { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         ],
         bestIv: { iv: '0/11/13', cp: 1499 },
       },
@@ -2017,7 +2017,7 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Last Resort', 'Heat Wave', 'Superpower'],
     greatLeague: {
-      rank: 632,
+      rank: 594,
       moveset: { fast: ['Ember'], charged: ['Heat Wave', 'Superpower'] },
       bestIv: { iv: '0/15/13', cp: 1500 },
     },
@@ -2033,10 +2033,10 @@ const PVPOKE = {
     types: ['fairy'],
     evolution: [
       [
-        { id: 'flabebe', name: 'Flabebe', rank: 1124, raidRank: 144 },
+        { id: 'flabebe', name: 'Flabebe', rank: 1130, raidRank: 144 },
       ],
       [
-        { id: 'floette', name: 'Floette', rank: 761, raidRank: 131, candy: 25 },
+        { id: 'floette', name: 'Floette', rank: 798, raidRank: 131, candy: 25 },
       ],
       [
         { id: 'florges', name: 'Florges', rank: 6, raidRank: 14, current: true, candy: 100, quest: true },
@@ -2050,17 +2050,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Chilling Water'],
     greatLeague: {
-      rank: 7,
+      rank: 10,
       moveset: { fast: ['Fairy Wind'], charged: ['Moonblast', 'Chilling Water'] },
       beats: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
       ],
       losesTo: [
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
       ],
       bestIv: { iv: '0/14/13', cp: 1500 },
     },
@@ -2086,7 +2086,7 @@ const PVPOKE = {
     types: ['bug', 'steel'],
     evolution: [
       [
-        { id: 'pineco', name: 'Pineco', rank: 1000 },
+        { id: 'pineco', name: 'Pineco', rank: 1004 },
       ],
       [
         { id: 'forretress', name: 'Forretress', rank: 48, current: true, candy: 50 },
@@ -2094,17 +2094,17 @@ const PVPOKE = {
     ],
     buddyKm: 5,
     greatLeague: {
-      rank: 81,
+      rank: 85,
       moveset: { fast: ['Volt Switch'], charged: ['Rock Tomb', 'Sand Tomb'] },
       beats: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
+        { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
       ],
       losesTo: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/9/15', cp: 1500 },
     },
@@ -2125,17 +2125,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 73,
+        rank: 75,
         moveset: { fast: ['Volt Switch'], charged: ['Rock Tomb', 'Sand Tomb'] },
         beats: [
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
           { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
           { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
         ],
         losesTo: [
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
         ],
         bestIv: { iv: '0/9/15', cp: 1500 },
       },
@@ -2165,22 +2165,22 @@ const PVPOKE = {
         { id: 'sentret', name: 'Sentret' },
       ],
       [
-        { id: 'furret', name: 'Furret', rank: 47, current: true, candy: 25 },
+        { id: 'furret', name: 'Furret', rank: 52, current: true, candy: 25 },
       ],
     ],
     buddyKm: 1,
     greatLeague: {
-      rank: 47,
+      rank: 52,
       moveset: { fast: ['Sucker Punch'], charged: ['Swift', 'Brick Break'] },
       beats: [
-        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 8, raidRank: 89 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       bestIv: { iv: '1/15/14', cp: 1500 },
     },
@@ -2230,7 +2230,7 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Synchronoise'],
     greatLeague: {
-      rank: 422,
+      rank: 455,
       moveset: { fast: ['Confusion'], charged: ['Synchronoise', 'Triple Axel'] },
       bestIv: { iv: '0/15/15', cp: 1496 },
     },
@@ -2264,7 +2264,7 @@ const PVPOKE = {
     maxForms: ['Dynamax'],
     evolution: [
       [
-        { id: 'roggenrola', name: 'Roggenrola', rank: 1097, raidRank: 68 },
+        { id: 'roggenrola', name: 'Roggenrola', rank: 1101, raidRank: 68 },
       ],
       [
         { id: 'boldore', name: 'Boldore', rank: 762, raidRank: 49, candy: 50 },
@@ -2294,7 +2294,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Meteor Beam'],
     greatLeague: {
-      rank: 689,
+      rank: 699,
       moveset: { fast: ['Lock On'], charged: ['Rock Slide', 'Superpower'] },
       bestIv: { iv: '0/11/15', cp: 1499 },
     },
@@ -2305,7 +2305,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 575,
+        rank: 567,
         moveset: { fast: ['Lock On'], charged: ['Rock Slide', 'Superpower'] },
         bestIv: { iv: '0/11/15', cp: 1499 },
       },
@@ -2330,7 +2330,7 @@ const PVPOKE = {
         { id: 'gothita', name: 'Gothita', raidRank: 135 },
       ],
       [
-        { id: 'gothorita', name: 'Gothorita', rank: 847, raidRank: 97, candy: 25 },
+        { id: 'gothorita', name: 'Gothorita', rank: 845, raidRank: 97, candy: 25 },
       ],
       [
         { id: 'gothitelle', name: 'Gothitelle', rank: 382, raidRank: 48, current: true, candy: 100 },
@@ -2343,7 +2343,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 598,
+      rank: 586,
       moveset: { fast: ['Confusion'], charged: ['Rock Slide', 'Future Sight'] },
       bestIv: { iv: '0/15/15', cp: 1497 },
     },
@@ -2354,7 +2354,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 711,
+        rank: 707,
         moveset: { fast: ['Confusion'], charged: ['Rock Slide', 'Future Sight'] },
         bestIv: { iv: '0/15/15', cp: 1497 },
       },
@@ -2395,7 +2395,7 @@ const PVPOKE = {
     },
     buddyKm: 1,
     greatLeague: {
-      rank: 239,
+      rank: 254,
       moveset: { fast: ['Bite'], charged: ['Body Slam', 'Trailblaze'] },
       bestIv: { iv: '0/12/14', cp: 1500 },
     },
@@ -2417,17 +2417,17 @@ const PVPOKE = {
     },
     buddyKm: 20,
     greatLeague: {
-      rank: 29,
+      rank: 21,
       moveset: { fast: ['Dragon Tail'], charged: ['Brutal Swing', 'Sludge Bomb'] },
       beats: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+        { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       bestIv: { iv: '1/15/15', cp: 1497 },
     },
@@ -2484,7 +2484,7 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Dragon Tail', 'Dragon Pulse', 'Aqua Tail'],
     greatLeague: {
-      rank: 376,
+      rank: 379,
       moveset: { fast: ['Dragon Breath'], charged: ['Aqua Tail', 'Twister'] },
       bestIv: { iv: '0/14/15', cp: 1499 },
     },
@@ -2505,7 +2505,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 317,
+        rank: 311,
         moveset: { fast: ['Dragon Breath'], charged: ['Aqua Tail', 'Twister'] },
         bestIv: { iv: '0/14/15', cp: 1499 },
       },
@@ -2550,7 +2550,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 401,
+      rank: 383,
       moveset: { fast: ['Force Palm'], charged: ['Upper Hand', 'Chilling Water'] },
       bestIv: { iv: '0/14/14', cp: 1500 },
     },
@@ -2561,7 +2561,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 446,
+        rank: 428,
         moveset: { fast: ['Force Palm'], charged: ['Upper Hand', 'Chilling Water'] },
         bestIv: { iv: '0/14/14', cp: 1500 },
       },
@@ -2587,7 +2587,7 @@ const PVPOKE = {
         { id: 'hatenna', name: 'Hatenna', raidRank: 55 },
       ],
       [
-        { id: 'hattrem', name: 'Hattrem', rank: 731, raidRank: 41, candy: 25 },
+        { id: 'hattrem', name: 'Hattrem', rank: 716, raidRank: 41, candy: 25 },
       ],
       [
         { id: 'hatterene', name: 'Hatterene', rank: 465, raidRank: 11, current: true, candy: 100 },
@@ -2605,7 +2605,7 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 712,
+      rank: 720,
       moveset: { fast: ['Psycho Cut'], charged: ['Psyshock', 'Power Whip'] },
       bestIv: { iv: '0/11/14', cp: 1500 },
     },
@@ -2621,10 +2621,10 @@ const PVPOKE = {
     types: ['ground'],
     evolution: [
       [
-        { id: 'hippopotas', name: 'Hippopotas', rank: 246, raidRank: 99 },
+        { id: 'hippopotas', name: 'Hippopotas', rank: 255, raidRank: 99 },
       ],
       [
-        { id: 'hippowdon', name: 'Hippowdon', rank: 53, raidRank: 21, current: true, candy: 50 },
+        { id: 'hippowdon', name: 'Hippowdon', rank: 55, raidRank: 21, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -2634,17 +2634,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 53,
+      rank: 55,
       moveset: { fast: ['Sand Attack'], charged: ['Weather Ball (Rock)', 'Earth Power'] },
       beats: [
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-        { id: 'stunfisk', name: 'Stunfisk', rank: 25, raidRank: 77 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/14/10', cp: 1499 },
     },
@@ -2668,14 +2668,14 @@ const PVPOKE = {
         rank: 63,
         moveset: { fast: ['Sand Attack'], charged: ['Weather Ball (Rock)', 'Earth Power'] },
         beats: [
-          { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+          { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         ],
         bestIv: { iv: '0/14/10', cp: 1499 },
       },
@@ -2701,7 +2701,7 @@ const PVPOKE = {
         { id: 'sobble', name: 'Sobble', raidRank: 157 },
       ],
       [
-        { id: 'drizzile', name: 'Drizzile', rank: 1079, raidRank: 107, candy: 25 },
+        { id: 'drizzile', name: 'Drizzile', rank: 1077, raidRank: 107, candy: 25 },
       ],
       [
         { id: 'inteleon', name: 'Inteleon', rank: 743, raidRank: 17, current: true, candy: 100 },
@@ -2721,7 +2721,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Hydro Cannon'],
     greatLeague: {
-      rank: 897,
+      rank: 891,
       moveset: { fast: ['Water Gun'], charged: ['Snipe Shot', 'Hydro Cannon'] },
       bestIv: { iv: '0/13/12', cp: 1500 },
     },
@@ -2738,10 +2738,10 @@ const PVPOKE = {
     maxForms: ['Dynamax'],
     evolution: [
       [
-        { id: 'bulbasaur', name: 'Bulbasaur', rank: 1056, raidRank: 104 },
+        { id: 'bulbasaur', name: 'Bulbasaur', rank: 1051, raidRank: 104 },
       ],
       [
-        { id: 'ivysaur', name: 'Ivysaur', rank: 807, raidRank: 59, current: true, candy: 25 },
+        { id: 'ivysaur', name: 'Ivysaur', rank: 803, raidRank: 59, current: true, candy: 25 },
       ],
       [
         { id: 'venusaur', name: 'Venusaur', rank: 203, raidRank: 8, candy: 100 },
@@ -2759,13 +2759,13 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 807,
+      rank: 803,
       moveset: { fast: ['Vine Whip'], charged: ['Power Whip', 'Sludge Bomb'] },
       bestIv: { iv: '0/13/14', cp: 1498 },
     },
     shadow: {
       greatLeague: {
-        rank: 904,
+        rank: 895,
         moveset: { fast: ['Vine Whip'], charged: ['Power Whip', 'Sludge Bomb'] },
         bestIv: { iv: '0/13/14', cp: 1498 },
       },
@@ -2782,7 +2782,7 @@ const PVPOKE = {
     types: ['water', 'ghost'],
     evolution: [
       [
-        { id: 'frillish', name: 'Frillish', rank: 473, raidRank: 90 },
+        { id: 'frillish', name: 'Frillish', rank: 448, raidRank: 90 },
       ],
       [
         { id: 'jellicent', name: 'Jellicent', rank: 20, raidRank: 49, current: true, candy: 50 },
@@ -2798,14 +2798,14 @@ const PVPOKE = {
       rank: 22,
       moveset: { fast: ['Hex'], charged: ['Surf', 'Shadow Ball'] },
       beats: [
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       bestIv: { iv: '1/14/14', cp: 1498 },
     },
@@ -2837,7 +2837,7 @@ const PVPOKE = {
         { id: 'skiploom', name: 'Skiploom', raidRank: 133, candy: 25 },
       ],
       [
-        { id: 'jumpluff', name: 'Jumpluff', rank: 66, raidRank: 39, current: true, candy: 100 },
+        { id: 'jumpluff', name: 'Jumpluff', rank: 70, raidRank: 39, current: true, candy: 100 },
       ],
     ],
     raid: {
@@ -2848,17 +2848,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Acrobatics'],
     greatLeague: {
-      rank: 66,
+      rank: 70,
       moveset: { fast: ['Fairy Wind'], charged: ['Energy Ball', 'Acrobatics'] },
       beats: [
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
       ],
       losesTo: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '0/14/14', cp: 1499 },
     },
@@ -2869,7 +2869,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 111,
+        rank: 114,
         moveset: { fast: ['Fairy Wind'], charged: ['Energy Ball', 'Acrobatics'] },
         bestIv: { iv: '0/14/14', cp: 1499 },
       },
@@ -2904,7 +2904,7 @@ const PVPOKE = {
     },
     buddyKm: 1,
     greatLeague: {
-      rank: 674,
+      rank: 693,
       moveset: { fast: ['Thunder Shock'], charged: ['Acrobatics', 'Aerial Ace'] },
       bestIv: { iv: '0/15/14', cp: 1499 },
     },
@@ -2920,10 +2920,10 @@ const PVPOKE = {
     types: ['water', 'electric'],
     evolution: [
       [
-        { id: 'chinchou', name: 'Chinchou', rank: 1030, raidRank: 109 },
+        { id: 'chinchou', name: 'Chinchou', rank: 1020, raidRank: 109 },
       ],
       [
-        { id: 'lanturn', name: 'Lanturn', rank: 345, raidRank: 78, current: true, candy: 50 },
+        { id: 'lanturn', name: 'Lanturn', rank: 332, raidRank: 78, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -2933,7 +2933,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 345,
+      rank: 332,
       moveset: { fast: ['Spark'], charged: ['Surf', 'Thunderbolt'] },
       bestIv: { iv: '0/13/14', cp: 1500 },
     },
@@ -2962,17 +2962,17 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Ice Shard', 'Dragon Pulse', 'Ice Beam'],
     greatLeague: {
-      rank: 55,
+      rank: 53,
       moveset: { fast: ['Psywave'], charged: ['Sparkling Aria', 'Ice Beam'] },
       beats: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       losesTo: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'dunsparce', name: 'Dunsparce', rank: 34, raidRank: 73 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
       ],
       bestIv: { iv: '0/10/14', cp: 1498 },
     },
@@ -2993,17 +2993,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 75,
+        rank: 74,
         moveset: { fast: ['Psywave'], charged: ['Sparkling Aria', 'Ice Beam'] },
         beats: [
-          { id: 'clodsire', name: 'Clodsire', rank: 19, raidRank: 54 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
         ],
         losesTo: [
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
         ],
         bestIv: { iv: '0/10/14', cp: 1498 },
       },
@@ -3035,7 +3035,7 @@ const PVPOKE = {
     types: ['normal'],
     evolution: [
       [
-        { id: 'lickitung', name: 'Lickitung', rank: 284, current: true },
+        { id: 'lickitung', name: 'Lickitung', rank: 307, current: true },
       ],
       [
         { id: 'lickilicky', name: 'Lickilicky', rank: 132, raidRank: 57, candy: 100, item: 'Sinnoh Stone' },
@@ -3044,7 +3044,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Body Slam'],
     greatLeague: {
-      rank: 284,
+      rank: 307,
       moveset: { fast: ['Lick'], charged: ['Body Slam', 'Power Whip'] },
       bestIv: { iv: '8/14/15', cp: 1499 },
     },
@@ -3068,7 +3068,7 @@ const PVPOKE = {
     },
     buddyKm: 1,
     greatLeague: {
-      rank: 430,
+      rank: 445,
       moveset: { fast: ['Sucker Punch'], charged: ['X-Scissor', 'Trailblaze'] },
       bestIv: { iv: '0/14/14', cp: 1499 },
     },
@@ -3085,16 +3085,16 @@ const PVPOKE = {
     maxForms: ['Dynamax', 'Gigantamax'],
     evolution: [
       [
-        { id: 'machop', name: 'Machop', rank: 454, raidRank: 117 },
+        { id: 'machop', name: 'Machop', rank: 450, raidRank: 117 },
       ],
       [
-        { id: 'machoke', name: 'Machoke', rank: 202, raidRank: 68, candy: 25 },
+        { id: 'machoke', name: 'Machoke', rank: 206, raidRank: 68, candy: 25 },
       ],
       [
         {
           id: 'machamp',
           name: 'Machamp',
-          rank: 39,
+          rank: 36,
           raidRank: 15,
           current: true,
           candy: 100,
@@ -3116,17 +3116,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Karate Chop', 'Stone Edge', 'Submission', 'Payback'],
     greatLeague: {
-      rank: 82,
+      rank: 81,
       moveset: { fast: ['Karate Chop'], charged: ['Cross Chop', 'Rock Slide'] },
       beats: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       bestIv: { iv: '0/14/11', cp: 1500 },
     },
@@ -3137,17 +3137,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 39,
+        rank: 36,
         moveset: { fast: ['Karate Chop'], charged: ['Cross Chop', 'Rock Slide'] },
         beats: [
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
           { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
         ],
         bestIv: { iv: '0/14/11', cp: 1500 },
       },
@@ -3184,7 +3184,7 @@ const PVPOKE = {
         { id: 'inkay', name: 'Inkay', raidRank: 150 },
       ],
       [
-        { id: 'malamar', name: 'Malamar', rank: 40, raidRank: 91, current: true, candy: 50 },
+        { id: 'malamar', name: 'Malamar', rank: 37, raidRank: 91, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3199,17 +3199,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 48,
+      rank: 46,
       moveset: { fast: ['Psywave'], charged: ['Foul Play', 'Superpower'] },
       beats: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
       ],
       bestIv: { iv: '0/15/9', cp: 1500 },
     },
@@ -3230,17 +3230,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 40,
+        rank: 37,
         moveset: { fast: ['Psywave'], charged: ['Foul Play', 'Superpower'] },
         beats: [
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-          { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         ],
         losesTo: [
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-          { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+          { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+          { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
         ],
         bestIv: { iv: '0/15/9', cp: 1500 },
       },
@@ -3272,10 +3272,10 @@ const PVPOKE = {
     types: ['dark', 'flying'],
     evolution: [
       [
-        { id: 'vullaby', name: 'Vullaby', rank: 510, raidRank: 102 },
+        { id: 'vullaby', name: 'Vullaby', rank: 520, raidRank: 102 },
       ],
       [
-        { id: 'mandibuzz', name: 'Mandibuzz', rank: 67, raidRank: 93, current: true, candy: 50 },
+        { id: 'mandibuzz', name: 'Mandibuzz', rank: 71, raidRank: 93, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3285,16 +3285,16 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 67,
+      rank: 71,
       moveset: { fast: ['Snarl'], charged: ['Shadow Ball', 'Dark Pulse'] },
       beats: [
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
-        { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       bestIv: { iv: '0/13/15', cp: 1498 },
@@ -3311,10 +3311,10 @@ const PVPOKE = {
     types: ['water', 'flying'],
     evolution: [
       [
-        { id: 'mantyke', name: 'Mantyke', rank: 814, raidRank: 169 },
+        { id: 'mantyke', name: 'Mantyke', rank: 801, raidRank: 169 },
       ],
       [
-        { id: 'mantine', name: 'Mantine', rank: 56, raidRank: 92, current: true, candy: 50 },
+        { id: 'mantine', name: 'Mantine', rank: 49, raidRank: 92, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3324,17 +3324,17 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 56,
+      rank: 49,
       moveset: { fast: ['Wing Attack'], charged: ['Twister', 'Water Pulse'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       bestIv: { iv: '0/15/14', cp: 1500 },
     },
@@ -3350,10 +3350,10 @@ const PVPOKE = {
     types: ['ground'],
     evolution: [
       [
-        { id: 'cubone', name: 'Cubone', rank: 927, raidRank: 113 },
+        { id: 'cubone', name: 'Cubone', rank: 921, raidRank: 113 },
       ],
       [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53, current: true, candy: 50 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3363,17 +3363,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 16,
+      rank: 18,
       moveset: { fast: ['Mud Slap'], charged: ['Bone Club', 'Rock Slide'] },
       beats: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/14/14', cp: 1500 },
     },
@@ -3384,17 +3384,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 21,
+        rank: 19,
         moveset: { fast: ['Mud Slap'], charged: ['Bone Club', 'Rock Slide'] },
         beats: [
-          { id: 'stunfisk', name: 'Stunfisk', rank: 25, raidRank: 77 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
           { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
         ],
         losesTo: [
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
         ],
         bestIv: { iv: '0/14/14', cp: 1500 },
       },
@@ -3430,7 +3430,7 @@ const PVPOKE = {
         { id: 'meditite', name: 'Meditite', raidRank: 139 },
       ],
       [
-        { id: 'medicham', name: 'Medicham', rank: 57, raidRank: 116, current: true, candy: 50 },
+        { id: 'medicham', name: 'Medicham', rank: 56, raidRank: 116, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3440,17 +3440,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 57,
+      rank: 56,
       moveset: { fast: ['Psycho Cut'], charged: ['Dynamic Punch', 'Ice Punch'] },
       beats: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       bestIv: { iv: '5/15/15', cp: 1499 },
     },
@@ -3488,13 +3488,13 @@ const PVPOKE = {
       moveset: { fast: ['Thunder Shock'], charged: ['Double Iron Bash', 'Dynamic Punch'] },
       beats: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       losesTo: [
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       bestIv: { iv: '1/15/14', cp: 1499 },
     },
@@ -3523,7 +3523,7 @@ const PVPOKE = {
         { id: 'sprigatito', name: 'Sprigatito', raidRank: 51 },
       ],
       [
-        { id: 'floragato', name: 'Floragato', rank: 795, raidRank: 40, candy: 25 },
+        { id: 'floragato', name: 'Floragato', rank: 805, raidRank: 40, candy: 25 },
       ],
       [
         { id: 'meowscarada', name: 'Meowscarada', rank: 471, raidRank: 24, current: true, candy: 100 },
@@ -3537,7 +3537,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Frenzy Plant'],
     greatLeague: {
-      rank: 491,
+      rank: 507,
       moveset: { fast: ['Leafage'], charged: ['Night Slash', 'Frenzy Plant'] },
       bestIv: { iv: '0/13/13', cp: 1499 },
     },
@@ -3561,14 +3561,14 @@ const PVPOKE = {
       rank: 2,
       moveset: { fast: ['Shadow Claw'], charged: ['Shadow Sneak', 'Play Rough'] },
       beats: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
         { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       bestIv: { iv: '1/14/15', cp: 1500 },
     },
@@ -3607,7 +3607,7 @@ const PVPOKE = {
     buddyKm: 20,
     specialMoves: ['Sky Attack'],
     greatLeague: {
-      rank: 701,
+      rank: 694,
       moveset: { fast: ['Wing Attack'], charged: ['Heat Wave', 'Fly'] },
       bestIv: { iv: '1/15/15', cp: 1500 },
     },
@@ -3618,7 +3618,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 702,
+        rank: 712,
         moveset: { fast: ['Wing Attack'], charged: ['Heat Wave', 'Fly'] },
         bestIv: { iv: '1/15/15', cp: 1500 },
       },
@@ -3646,17 +3646,17 @@ const PVPOKE = {
     },
     buddyKm: 20,
     greatLeague: {
-      rank: 88,
+      rank: 87,
       moveset: { fast: ['Sucker Punch'], charged: ['Brave Bird', 'Fly'] },
       beats: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+        { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
       ],
       bestIv: { iv: '0/13/12', cp: 1499 },
     },
@@ -3685,7 +3685,7 @@ const PVPOKE = {
         { id: 'vulpix', name: 'Vulpix', raidRank: 123 },
       ],
       [
-        { id: 'ninetales', name: 'Ninetales', rank: 5, raidRank: 58, current: true, candy: 50 },
+        { id: 'ninetales', name: 'Ninetales', rank: 6, raidRank: 58, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3696,17 +3696,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Ember', 'Fire Blast', 'Flamethrower', 'Energy Ball'],
     greatLeague: {
-      rank: 33,
+      rank: 29,
       moveset: { fast: ['Ember'], charged: ['Weather Ball (Fire)', 'Energy Ball'] },
       beats: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
       ],
       losesTo: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '0/15/15', cp: 1495 },
     },
@@ -3727,17 +3727,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 5,
+        rank: 6,
         moveset: { fast: ['Ember'], charged: ['Weather Ball (Fire)', 'Energy Ball'] },
         beats: [
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
           { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
-          { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         ],
         bestIv: { iv: '0/15/15', cp: 1495 },
       },
@@ -3790,17 +3790,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Chilling Water'],
     greatLeague: {
-      rank: 77,
+      rank: 80,
       moveset: { fast: ['Powder Snow'], charged: ['Weather Ball (Ice)', 'Chilling Water'] },
       beats: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'fearow', name: 'Fearow', rank: 32, raidRank: 51 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
       ],
       losesTo: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/14/12', cp: 1500 },
     },
@@ -3821,17 +3821,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 78,
+        rank: 77,
         moveset: { fast: ['Powder Snow'], charged: ['Weather Ball (Ice)', 'Chilling Water'] },
         beats: [
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'fearow', name: 'Fearow', rank: 32, raidRank: 51 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+          { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
         ],
         losesTo: [
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+          { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         ],
         bestIv: { iv: '0/14/12', cp: 1500 },
       },
@@ -3902,7 +3902,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 616,
+      rank: 607,
       moveset: { fast: ['Shadow Claw'], charged: ['Close Combat', 'Trailblaze'] },
       bestIv: { iv: '1/15/15', cp: 1495 },
     },
@@ -3918,7 +3918,7 @@ const PVPOKE = {
     types: ['fire', 'normal'],
     evolution: [
       [
-        { id: 'litleo', name: 'Litleo', rank: 346, raidRank: 101 },
+        { id: 'litleo', name: 'Litleo', rank: 333, raidRank: 101 },
       ],
       [
         { id: 'pyroar', name: 'Pyroar', rank: 295, raidRank: 46, current: true, candy: 50, gender: 'male' },
@@ -3931,7 +3931,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 336,
+      rank: 319,
       moveset: { fast: ['Incinerate'], charged: ['Swift', 'Dark Pulse'] },
       bestIv: { iv: '0/15/10', cp: 1500 },
     },
@@ -3950,7 +3950,7 @@ const PVPOKE = {
         { id: 'wooper', name: 'Wooper', raidRank: 123 },
       ],
       [
-        { id: 'quagsire', name: 'Quagsire', rank: 9, raidRank: 47, current: true, candy: 50 },
+        { id: 'quagsire', name: 'Quagsire', rank: 4, raidRank: 47, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -3961,17 +3961,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Aqua Tail'],
     greatLeague: {
-      rank: 9,
+      rank: 5,
       moveset: { fast: ['Mud Shot'], charged: ['Aqua Tail', 'Stone Edge'] },
       beats: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
       ],
       bestIv: { iv: '0/15/14', cp: 1499 },
     },
@@ -3982,17 +3982,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 10,
+        rank: 4,
         moveset: { fast: ['Mud Shot'], charged: ['Aqua Tail', 'Stone Edge'] },
         beats: [
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+          { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
         ],
         losesTo: [
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+          { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
         ],
         bestIv: { iv: '0/15/14', cp: 1499 },
       },
@@ -4017,7 +4017,7 @@ const PVPOKE = {
         { id: 'quaxly', name: 'Quaxly', raidRank: 126 },
       ],
       [
-        { id: 'quaxwell', name: 'Quaxwell', rank: 560, raidRank: 105, candy: 25 },
+        { id: 'quaxwell', name: 'Quaxwell', rank: 535, raidRank: 105, candy: 25 },
       ],
       [
         { id: 'quaquaval', name: 'Quaquaval', rank: 252, raidRank: 16, current: true, candy: 100 },
@@ -4031,7 +4031,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Hydro Cannon'],
     greatLeague: {
-      rank: 269,
+      rank: 260,
       moveset: { fast: ['Low Kick'], charged: ['Close Combat', 'Hydro Cannon'] },
       bestIv: { iv: '0/15/15', cp: 1499 },
     },
@@ -4051,7 +4051,7 @@ const PVPOKE = {
         { id: 'scorbunny', name: 'Scorbunny', raidRank: 110 },
       ],
       [
-        { id: 'raboot', name: 'Raboot', rank: 929, raidRank: 76, current: true, candy: 25 },
+        { id: 'raboot', name: 'Raboot', rank: 922, raidRank: 76, current: true, candy: 25 },
       ],
       [
         { id: 'cinderace', name: 'Cinderace', rank: 439, raidRank: 34, candy: 100 },
@@ -4069,7 +4069,7 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 929,
+      rank: 922,
       moveset: { fast: ['Fire Spin'], charged: ['Flame Charge', 'Flamethrower'] },
       bestIv: { iv: '0/12/14', cp: 1499 },
     },
@@ -4081,7 +4081,7 @@ const PVPOKE = {
     maxForms: ['Dynamax'],
     evolution: [
       [
-        { id: 'rhyhorn', name: 'Rhyhorn', rank: 888, raidRank: 77 },
+        { id: 'rhyhorn', name: 'Rhyhorn', rank: 883, raidRank: 77 },
       ],
       [
         { id: 'rhydon', name: 'Rhydon', rank: 805, raidRank: 12, candy: 25 },
@@ -4111,7 +4111,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Rock Wrecker'],
     greatLeague: {
-      rank: 644,
+      rank: 660,
       moveset: { fast: ['Mud Slap'], charged: ['Rock Wrecker', 'Drill Run'] },
       bestIv: { iv: '0/14/14', cp: 1500 },
     },
@@ -4122,7 +4122,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 593,
+        rank: 622,
         moveset: { fast: ['Mud Slap'], charged: ['Rock Wrecker', 'Drill Run'] },
         bestIv: { iv: '0/14/14', cp: 1500 },
       },
@@ -4148,7 +4148,7 @@ const PVPOKE = {
         { id: 'grookey', name: 'Grookey', raidRank: 128 },
       ],
       [
-        { id: 'thwackey', name: 'Thwackey', rank: 774, raidRank: 83, candy: 25 },
+        { id: 'thwackey', name: 'Thwackey', rank: 776, raidRank: 83, candy: 25 },
       ],
       [
         { id: 'rillaboom', name: 'Rillaboom', rank: 25, raidRank: 13, current: true, candy: 100 },
@@ -4171,13 +4171,13 @@ const PVPOKE = {
       rank: 26,
       moveset: { fast: ['Scratch'], charged: ['Drum Beating', 'Earth Power'] },
       beats: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
       ],
       losesTo: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
       ],
       bestIv: { iv: '0/12/13', cp: 1500 },
@@ -4226,33 +4226,33 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 41,
+      rank: 43,
       moveset: { fast: ['Shadow Claw'], charged: ['Foul Play', 'Power Gem'] },
       beats: [
-        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 8, raidRank: 89 },
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
         { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/15/15', cp: 1499 },
     },
     shadow: {
       greatLeague: {
-        rank: 24,
+        rank: 25,
         moveset: { fast: ['Shadow Claw'], charged: ['Foul Play', 'Drain Punch'] },
         beats: [
-          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 8, raidRank: 89 },
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-          { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         ],
         losesTo: [
           { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+          { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         ],
         bestIv: { iv: '0/15/15', cp: 1499 },
       },
@@ -4273,7 +4273,7 @@ const PVPOKE = {
         { id: 'scorbunny', name: 'Scorbunny', raidRank: 110, current: true },
       ],
       [
-        { id: 'raboot', name: 'Raboot', rank: 929, raidRank: 76, candy: 25 },
+        { id: 'raboot', name: 'Raboot', rank: 922, raidRank: 76, candy: 25 },
       ],
       [
         { id: 'cinderace', name: 'Cinderace', rank: 439, raidRank: 34, candy: 100 },
@@ -4298,7 +4298,7 @@ const PVPOKE = {
     maxForms: ['Dynamax', 'Gigantamax'],
     evolution: [
       [
-        { id: 'munchlax', name: 'Munchlax', rank: 347 },
+        { id: 'munchlax', name: 'Munchlax', rank: 322 },
       ],
       [
         { id: 'snorlax', name: 'Snorlax', rank: 18, current: true, candy: 50 },
@@ -4333,15 +4333,15 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 68,
+        rank: 64,
         moveset: { fast: ['Psywave'], charged: ['Body Slam', 'Superpower'] },
         beats: [
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
           { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
         ],
         losesTo: [
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+          { id: 'sableye', name: 'Shadow Sableye', rank: 25, raidRank: 78 },
           { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
           { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
         ],
@@ -4384,7 +4384,7 @@ const PVPOKE = {
         { id: 'starly', name: 'Starly' },
       ],
       [
-        { id: 'staravia', name: 'Staravia', rank: 729, raidRank: 81, candy: 25 },
+        { id: 'staravia', name: 'Staravia', rank: 723, raidRank: 81, candy: 25 },
       ],
       [
         { id: 'staraptor', name: 'Staraptor', rank: 215, raidRank: 9, current: true, candy: 100 },
@@ -4398,7 +4398,7 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Gust'],
     greatLeague: {
-      rank: 474,
+      rank: 469,
       moveset: { fast: ['Wing Attack'], charged: ['Blaze Kick', 'Fly'] },
       bestIv: { iv: '0/13/13', cp: 1500 },
     },
@@ -4409,7 +4409,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 372,
+        rank: 357,
         moveset: { fast: ['Wing Attack'], charged: ['Blaze Kick', 'Fly'] },
         bestIv: { iv: '0/13/13', cp: 1500 },
       },
@@ -4436,17 +4436,17 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 25,
+      rank: 27,
       moveset: { fast: ['Thunder Shock'], charged: ['Discharge', 'Mud Bomb'] },
       beats: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
       ],
       losesTo: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'lopunny', name: 'Lopunny', rank: 9, raidRank: 112 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       bestIv: { iv: '0/12/15', cp: 1498 },
     },
@@ -4467,17 +4467,17 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 13,
+      rank: 30,
       moveset: { fast: ['Mud Shot'], charged: ['Rock Slide', 'Earthquake'] },
       beats: [
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       losesTo: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
+        { id: 'marowak', name: 'Marowak', rank: 18, raidRank: 53 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
+        { id: 'rillaboom', name: 'Rillaboom', rank: 25, raidRank: 13 },
       ],
       bestIv: { iv: '0/12/15', cp: 1498 },
     },
@@ -4517,7 +4517,7 @@ const PVPOKE = {
         { id: 'mudkip', name: 'Mudkip' },
       ],
       [
-        { id: 'marshtomp', name: 'Marshtomp', rank: 378, raidRank: 63, candy: 25 },
+        { id: 'marshtomp', name: 'Marshtomp', rank: 354, raidRank: 63, candy: 25 },
       ],
       [
         { id: 'swampert', name: 'Swampert', rank: 49, raidRank: 11, current: true, candy: 100 },
@@ -4531,17 +4531,17 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Hydro Cannon'],
     greatLeague: {
-      rank: 79,
+      rank: 72,
       moveset: { fast: ['Mud Shot'], charged: ['Hydro Cannon', 'Earthquake'] },
       beats: [
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'quagsire', name: 'Shadow Quagsire', rank: 9, raidRank: 47 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
       ],
       losesTo: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '0/14/14', cp: 1498 },
     },
@@ -4562,17 +4562,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 80,
+        rank: 78,
         moveset: { fast: ['Mud Shot'], charged: ['Hydro Cannon', 'Earthquake'] },
         beats: [
-          { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-          { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+          { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         ],
         losesTo: [
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
           { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
         ],
         bestIv: { iv: '0/14/14', cp: 1498 },
       },
@@ -4597,7 +4597,7 @@ const PVPOKE = {
         { id: 'nickit', name: 'Nickit', raidRank: 185 },
       ],
       [
-        { id: 'thievul', name: 'Thievul', rank: 49, raidRank: 105, current: true, candy: 50 },
+        { id: 'thievul', name: 'Thievul', rank: 54, raidRank: 105, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -4608,17 +4608,17 @@ const PVPOKE = {
     buddyKm: 1,
     specialMoves: ['Icy Wind'],
     greatLeague: {
-      rank: 49,
+      rank: 54,
       moveset: { fast: ['Sucker Punch'], charged: ['Night Slash', 'Icy Wind'] },
       beats: [
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
-        { id: 'corviknight', name: 'Corviknight', rank: 2, raidRank: 35 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'vigoroth', name: 'Vigoroth', rank: 14, raidRank: 113 },
+        { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
       ],
       bestIv: { iv: '0/15/11', cp: 1499 },
     },
@@ -4637,7 +4637,7 @@ const PVPOKE = {
         { id: 'tinkatink', name: 'Tinkatink', raidRank: 50 },
       ],
       [
-        { id: 'tinkatuff', name: 'Tinkatuff', rank: 332, raidRank: 45, candy: 25 },
+        { id: 'tinkatuff', name: 'Tinkatuff', rank: 323, raidRank: 45, candy: 25 },
       ],
       [
         { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28, current: true, candy: 100 },
@@ -4654,14 +4654,14 @@ const PVPOKE = {
       rank: 20,
       moveset: { fast: ['Fairy Wind'], charged: ['Gigaton Hammer', 'Bulldoze'] },
       beats: [
+        { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       losesTo: [
-        { id: 'marowak', name: 'Marowak', rank: 16, raidRank: 53 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '1/14/14', cp: 1497 },
     },
@@ -4687,10 +4687,10 @@ const PVPOKE = {
     types: ['grass', 'ground'],
     evolution: [
       [
-        { id: 'turtwig', name: 'Turtwig', rank: 1127, raidRank: 119 },
+        { id: 'turtwig', name: 'Turtwig', rank: 1128, raidRank: 119 },
       ],
       [
-        { id: 'grotle', name: 'Grotle', rank: 743, raidRank: 61, candy: 25 },
+        { id: 'grotle', name: 'Grotle', rank: 754, raidRank: 61, candy: 25 },
       ],
       [
         { id: 'torterra', name: 'Torterra', rank: 313, raidRank: 15, current: true, candy: 100 },
@@ -4704,7 +4704,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Frenzy Plant'],
     greatLeague: {
-      rank: 571,
+      rank: 578,
       moveset: { fast: ['Mud Slap'], charged: ['Frenzy Plant', 'Sand Tomb'] },
       bestIv: { iv: '0/11/13', cp: 1500 },
     },
@@ -4715,7 +4715,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 639,
+        rank: 648,
         moveset: { fast: ['Mud Slap'], charged: ['Frenzy Plant', 'Sand Tomb'] },
         bestIv: { iv: '0/11/13', cp: 1500 },
       },
@@ -4740,7 +4740,7 @@ const PVPOKE = {
         { id: 'mareanie', name: 'Mareanie', raidRank: 82 },
       ],
       [
-        { id: 'toxapex', name: 'Toxapex', rank: 27, raidRank: 57, current: true, candy: 50 },
+        { id: 'toxapex', name: 'Toxapex', rank: 23, raidRank: 57, current: true, candy: 50 },
       ],
     ],
     raid: {
@@ -4750,17 +4750,17 @@ const PVPOKE = {
     },
     buddyKm: 3,
     greatLeague: {
-      rank: 27,
+      rank: 23,
       moveset: { fast: ['Bite'], charged: ['Brine', 'Sludge Wave'] },
       beats: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
+        { id: 'florges', name: 'Florges', rank: 6, raidRank: 14 },
       ],
       losesTo: [
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '0/15/15', cp: 1499 },
     },
@@ -4797,7 +4797,7 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 327,
+      rank: 324,
       moveset: { fast: ['Shadow Claw'], charged: ['Shadow Ball', 'Seed Bomb'] },
       bestIv: { iv: '0/15/15', cp: 1497 },
     },
@@ -4808,7 +4808,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 280,
+        rank: 292,
         moveset: { fast: ['Shadow Claw'], charged: ['Shadow Ball', 'Foul Play'] },
         bestIv: { iv: '0/15/15', cp: 1497 },
       },
@@ -4853,7 +4853,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['High Jump Kick'],
     greatLeague: {
-      rank: 756,
+      rank: 770,
       moveset: { fast: ['Magical Leaf'], charged: ['Triple Axel', 'Grass Knot'] },
       bestIv: { iv: '0/15/13', cp: 1499 },
     },
@@ -4869,7 +4869,7 @@ const PVPOKE = {
     types: ['rock', 'dragon'],
     evolution: [
       [
-        { id: 'tyrunt', name: 'Tyrunt', rank: 551, raidRank: 82 },
+        { id: 'tyrunt', name: 'Tyrunt', rank: 560, raidRank: 82 },
       ],
       [
         {
@@ -4890,7 +4890,7 @@ const PVPOKE = {
     },
     buddyKm: 5,
     greatLeague: {
-      rank: 792,
+      rank: 802,
       moveset: { fast: ['Dragon Tail'], charged: ['Rock Tomb', 'Crunch'] },
       bestIv: { iv: '0/15/12', cp: 1498 },
     },
@@ -4901,7 +4901,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 804,
+        rank: 812,
         moveset: { fast: ['Dragon Tail'], charged: ['Rock Tomb', 'Crunch'] },
         bestIv: { iv: '0/15/12', cp: 1498 },
       },
@@ -4930,7 +4930,7 @@ const PVPOKE = {
         {
           id: 'umbreon',
           name: 'Umbreon',
-          rank: 30,
+          rank: 38,
           raidRank: 94,
           current: true,
           candy: 25,
@@ -4953,17 +4953,17 @@ const PVPOKE = {
     buddyKm: 5,
     specialMoves: ['Last Resort', 'Psychic'],
     greatLeague: {
-      rank: 30,
+      rank: 38,
       moveset: { fast: ['Snarl'], charged: ['Dark Pulse', 'Last Resort'] },
       beats: [
-        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 8, raidRank: 89 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
         { id: 'mimikyu', name: 'Mimikyu', rank: 2, raidRank: 59 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+        { id: 'dunsparce', name: 'Dunsparce', rank: 34, raidRank: 73 },
       ],
       losesTo: [
         { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
       ],
       bestIv: { iv: '0/15/15', cp: 1500 },
     },
@@ -4991,10 +4991,10 @@ const PVPOKE = {
     maxForms: ['Dynamax', 'Gigantamax'],
     evolution: [
       [
-        { id: 'bulbasaur', name: 'Bulbasaur', rank: 1056, raidRank: 104 },
+        { id: 'bulbasaur', name: 'Bulbasaur', rank: 1051, raidRank: 104 },
       ],
       [
-        { id: 'ivysaur', name: 'Ivysaur', rank: 807, raidRank: 59, candy: 25 },
+        { id: 'ivysaur', name: 'Ivysaur', rank: 803, raidRank: 59, candy: 25 },
       ],
       [
         { id: 'venusaur', name: 'Venusaur', rank: 203, raidRank: 8, current: true, candy: 100 },
@@ -5014,7 +5014,7 @@ const PVPOKE = {
     buddyKm: 3,
     specialMoves: ['Frenzy Plant'],
     greatLeague: {
-      rank: 342,
+      rank: 326,
       moveset: { fast: ['Vine Whip'], charged: ['Frenzy Plant', 'Sludge'] },
       bestIv: { iv: '0/14/11', cp: 1498 },
     },
@@ -5025,7 +5025,7 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 369,
+        rank: 365,
         moveset: { fast: ['Vine Whip'], charged: ['Frenzy Plant', 'Sludge'] },
         bestIv: { iv: '0/14/11', cp: 1498 },
       },
@@ -5066,14 +5066,14 @@ const PVPOKE = {
       rank: 14,
       moveset: { fast: ['Scratch'], charged: ['Rock Slide', 'Brick Break'] },
       beats: [
-        { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-        { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
-        { id: 'ninetales', name: 'Shadow Ninetales', rank: 5, raidRank: 58 },
+        { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+        { id: 'ninetales', name: 'Shadow Ninetales', rank: 6, raidRank: 58 },
+        { id: 'corsola_galarian', name: 'Galarian Corsola', rank: 11, raidRank: 89 },
       ],
       losesTo: [
-        { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
         { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
-        { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
+        { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+        { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
       ],
       bestIv: { iv: '1/15/15', cp: 1499 },
     },
@@ -5084,17 +5084,17 @@ const PVPOKE = {
     },
     shadow: {
       greatLeague: {
-        rank: 18,
+        rank: 17,
         moveset: { fast: ['Scratch'], charged: ['Rock Slide', 'Brick Break'] },
         beats: [
-          { id: 'altaria', name: 'Altaria', rank: 6, raidRank: 64 },
-          { id: 'cramorant', name: 'Cramorant', rank: 4, raidRank: 57 },
-          { id: 'dunsparce', name: 'Dunsparce', rank: 15, raidRank: 73 },
+          { id: 'altaria', name: 'Altaria', rank: 8, raidRank: 64 },
+          { id: 'cramorant', name: 'Cramorant', rank: 3, raidRank: 57 },
+          { id: 'quagsire', name: 'Shadow Quagsire', rank: 4, raidRank: 47 },
         ],
         losesTo: [
-          { id: 'tinkaton', name: 'Tinkaton', rank: 1, raidRank: 28 },
-          { id: 'sableye', name: 'Shadow Sableye', rank: 24, raidRank: 78 },
-          { id: 'clodsire', name: 'Clodsire', rank: 19, raidRank: 54 },
+          { id: 'clodsire', name: 'Clodsire', rank: 12, raidRank: 54 },
+          { id: 'melmetal', name: 'Melmetal', rank: 1, raidRank: 40, legendary: true },
+          { id: 'clefable', name: 'Clefable', rank: 3, raidRank: 22 },
         ],
         bestIv: { iv: '1/15/15', cp: 1499 },
       },
@@ -5123,7 +5123,7 @@ const PVPOKE = {
         {
           id: 'whimsicott',
           name: 'Whimsicott',
-          rank: 329,
+          rank: 350,
           raidRank: 34,
           current: true,
           candy: 50,
@@ -5143,7 +5143,7 @@ const PVPOKE = {
     },
     buddyKm: 1,
     greatLeague: {
-      rank: 329,
+      rank: 350,
       moveset: { fast: ['Fairy Wind'], charged: ['Moonblast', 'Seed Bomb'] },
       bestIv: { iv: '0/14/15', cp: 1499 },
     },
